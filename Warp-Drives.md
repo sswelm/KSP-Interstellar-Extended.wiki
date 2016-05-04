@@ -7,6 +7,6 @@ Warp drive in low kerbin orbit
 ![further away](http://i.imgur.com/KDI5xoz.png)
 Warp drive at average distance
 ![much further away](http://i.imgur.com/qedYlK4.png)
-Warp drive far away from Ferbin
+Warp drive far away from Kerbin
 
 Warp Power is achieved by any of the 3 warpdrives in KSP, The Light Warp Engine, the Foldable Warp Engine and the Heavy Warp Engine. The amount of warp power is directly dependent on the mass of the warp drive. Warp drives also stack linear, which means it will not matter if you use 24 ton of light warp drives or a single large warp drive. 
