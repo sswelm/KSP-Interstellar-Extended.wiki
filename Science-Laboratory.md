@@ -3,10 +3,10 @@
 --------------------------------------------------------------------------
 
 Science Labs can do many things, most of them require two Kerbals to do.
-* [[Create Antimatter|Science Lab###activate-antimatter-factory]]
-* [[Centrifuge Deuterium|Science-Lab###activate-centrifuge]]
-* [[Research Science|Science Lab###begin-research]]
-* [[Reprocess Nuclear Fuel|Science-Lab###reprocess-nuclear-fuel]]
+* [[Create Antimatter|Science Laboratory#activate-antimatter-factory]]
+* [[Centrifuge Deuterium|Science Laboratory#activate-centrifuge]]
+* [[Research Science|Science Laboratory#begin-research]]
+* [[Reprocess Nuclear Fuel|Science Laboratory#reprocess-nuclear-fuel]]
 * [Command Module for the IR Telescope's Direct Planetary Observation Mission](IR Telescope)
 
 ## Summary of Part Options
