@@ -1,4 +1,4 @@
-## Overview
+# Overview
 Chemical-fueled rockets derive their thrust from a chemical reaction that produces heat and pressure inside the rocket nozzle. Instead of pumping fuel into the rocket nozzle like a typical chemical rocket, these rocket nozzles simply include a heat exchanger connected to a [[reactor|Reactors]]; they derive their thrust from the high temperature of the reactor.
 
 As such, these rocket nozzles may produce almost innumerable combinations of thrust and specific impulse depending upon the reactor that they are connected to and the reaction mass you're using.  All sizes of thermal nozzle and turbojet function exactly the same, but they will suffer a large penalty if attached to the wrong-sized reactor.
@@ -8,6 +8,8 @@ As such, these rocket nozzles may produce almost innumerable combinations of thr
 ### Thermal Ramjet Nozzle
 
 ![](http://i.imgur.com/SSaKUIu.png)
+
+-------------------------------------------------------------
 
 The ISP of a thermal rocket is dependent on the temperature of the reactor.  The hotter the reactor, the higher the ISP becomes.  The amount of thrust a nozzle provides is dependant on both the thermal power of the reactor / thermal receiver and the ISP.  The higher the thermal power, the more thrust it produces.  The higher the ISP, the less thrust it produces.  The exact relation is given by the equation `P=1/2 * F * ISP * G0`, where P is the power of the reactor/ thermal receiver, F is the thrust it provides, ISP is it's ISP, and G0 is the force of gravity at Earth's or Kerbin's surface (9.81 m/s^2).
 
