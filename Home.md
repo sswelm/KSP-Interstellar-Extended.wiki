@@ -52,7 +52,7 @@ In KSP Interstellar Extended , reactors produce [[Thermal Power]], which is cons
 * [Molten Salt Reactor](wiki/Molten Salt Reactor) - Nuclear reactor with liquid core.
 * [Dusty Plasma Fission Fragment Reactor](wiki/Dusty Plasma Fission Fragment Reactor) - advanced fission reactor.
 * [Open Cycle Gas Core Reactor](wiki/Open Cycle Gas Core Reactor) - Nuclear reactor with great thermal power.
-* [Magnetic Confinement Fusion Reactor ] - Basic fusion reactor.
+* [Magnetic Confinement Fusion Reactor](wiki/Magnetic Confinement Fusion Reactor) - Basic fusion reactor.
 * [Magneto Inertial Fusion Reactor] - small version of fusion reactor.
 * [IXS Magnetic Confinement Fusion Reactor] - Advanced fusion reactor with integrated generator.
 * [Antimatter Initiated Fusion Reactor] - Fusion reactor that uses antimatter to start fission proces.
