@@ -185,4 +185,4 @@ These are topics for which we have more specific guides, and a few where we coul
 * [[IR Telescope Science Platform]]
 
 ## Have a Question?
-Check out the [FAQ](wiki/Frequently Asked Questions).  If that doesn't help, either I or another player will be happy to help on the [forum thread](http://forum.kerbalspaceprogram.com/threads/43839-0-23-KSP-Interstellar-%28Tweakables-New-ISRU-Preecoolers%29-Version-0-9-%28Beta%29).  Don't be overwhelmed by the hundreds of pages of forum posts for this mod.  Use the "search thread" tool near the upper right corner to find your particular issue.
+Check out the [FAQ](wiki/Frequently Asked Questions).  If that doesn't help, either I or another player will be happy to help on the [forum thread](http://forum.kerbalspaceprogram.com/index.php?/topic/100190-112-ksp-interstellar-extended-1815-01-05-2016-new-umbrella-radiator/).  Don't be overwhelmed by the hundreds of pages of forum posts for this mod.  Use the "search thread" tool near the upper right corner to find your particular issue.
