@@ -25,7 +25,7 @@ The available options are:
 * [[Water]]: Higher thrust and lower ISP compared to Kethane or [[LqdMethane]].
 * [[Ammonia]]: Slightly lower thrust and higher ISP compared to Kethane or [[LqdMethane]].
 
-### Thermal Turbojets
+### Thermal Turbojet
 
 ![](http://i.imgur.com/2x9ZYuU.png)
 
