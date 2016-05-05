@@ -42,34 +42,3 @@ The efficiency of a receiver depends on three factors:  **Distance**, **Angle**,
 The angle your receiver is at also affects the efficiency.  A receiver is most effective when pointed directly at the transmitter or relay satellite.  For the transceivers, this is directly in front of the dish.  For thermal receivers, this is anywhere directly tangent to the side of the receiver.  It is a good idea to place multiple receivers on your vessel in order to catch power from all sides, unless you can guarantee that it will be facing in a certain direction at all times (e.g. a surface base, or using another mod such as Infernal Robotics to put the receiver on a mast which is movable).
 
 Finally, an atmosphere greatly diminishes the effectiveness of microwave transmissions.  If your craft is in-atmosphere, the efficiency of the receivers will diminish.  Ground-based energy production facilities can be useful for launching payloads (e.g. typically by using rovers equipped with reactors and trancievers), but cannot be relied upon solely for energy production.
-
-## Part Stats
-### Small Receiver
-* **Mass:** 0.025 t
-* **Collector Area:** 0.75 m^2
-* **Modes:** Receive
-
-### Medium Phased Array Transceiver
-* **Mass:** 0.025 t
-* **Collector Area:** 4.9 m^2
-* **Modes:** Transmit, Relay, Receive
-
-### Large Phased Array Transceiver
-* **Mass:** 0.025 t
-* **Collector Area:** 98.2 m^2
-* **Modes:** Transmit, Relay, Receive
-
-### Small Thermal Receiver
-* **Mass:** 1 t
-* **Collector Area:** 1.5625 m^2
-* **Modes:** Receive
-
-### Medium Thermal Receiver
-* **Mass:** 2 t
-* **Collector Area:** 6.25 m^2
-* **Modes:** Receive
-
-### Large Thermal Receiver
-* **Mass:** 3.5 t
-* **Collector Area:** 14.0625 m^2
-* **Modes:** Receive
