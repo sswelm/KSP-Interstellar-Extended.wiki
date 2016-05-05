@@ -34,7 +34,7 @@ KSPI-E is fully integrated with [Community Tech Tree](http://forum.kerbalspacepr
 * [ATTILA Thruster](wiki/ATTILA Thruster) - An electrical engine that produces more thrust than the plasma engine, but at lower efficiency.
 * [CANDLE Traveling Wave Reactor Engine](wiki/CANDLE Traveling Wave Reactor Engine) - Tiny nuclear engine designed for probes.
 * [Closed Cycle Gas Core Engine](wiki/Closed Cycle Gas Core Engine) - Heavy nuclear engine with huge isp.
-* [Direct Cycle Nuclear Turbojet] - Atomic engine suitable for spaceplanes.
+* [Direct Cycle Nuclear Turbojet](wiki/Direct Cycle Nuclear Turbojet) - Atomic engine suitable for spaceplanes.
 * [Magnetic Nozzle] - Advenced electric engine that uses electromagnetic field.
 * [Magneto Inertial Fusion Engine] - Fusion Engine.
 * [Solid NTR NERVA] - Basic nuclear engine.
