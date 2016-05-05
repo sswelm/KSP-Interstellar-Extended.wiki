@@ -66,7 +66,7 @@ In KSP Interstellar Extended , reactors produce [[Thermal Power]], which is cons
 
 ### FTL Propulsion
 
-* [Alcubierre Drive](wiki/Alcubierre-Drive) - Translates a spacecraft through space without altering its physical momentum.
+* [Warp Drive](wiki/Warp Drives) - Translates a spacecraft through space without altering its physical momentum.
 
 ### Resource Detection
 
