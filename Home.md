@@ -40,7 +40,7 @@ KSPI-E is fully integrated with [Community Tech Tree](http://forum.kerbalspacepr
 * [Solid NTR NERVA](wiki/Solid NTR NERVA) - Basic nuclear engine.
 * [Thermal Launch Nozle](wiki/Thermal Launch Nozle) - Another thermal rocket designed for launches.
 * [Tokamak Fusion Engine](wiki/Tokamak Fusion Engine) - Fusion engine with buildin reactor.
-* [TORY Nuclear Ramjet Engine] - nuclear open cycle engine.
+* [TORY Nuclear Ramjet Engine](wiki/TORY Nuclear Ramjet Engine) - nuclear open cycle engine.
 * [VX-500 VASIMR Engine] - Ion engine.
 
 ### Energy Production
