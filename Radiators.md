@@ -1,4 +1,4 @@
-[Folding Radiators](##Folding Radiators)
+[Folding Radiators](#Folding Radiators)
 
 Radiators are used to dissipate any excess heat on a spacecraft.  Contrary to popular belief, space is not, in fact, very cold.  The temperature of space is very low, but since it is almost completely empty, no noticeable amount of convection (the primary method of heat dispersal on Earth) will occur. In space, the only way to dissipate heat is by radiating it away. Objects will dissipate heat depending on their temperature according to the [Stefan-Boltzmann law ( wikipedia )](http://en.wikipedia.org/wiki/Stefan-Boltzmann_law), which states objects will radiate away heat with respect to their area and the fourth power of their temperature.  Accordingly, the best way to get rid of heat in space is to stick out a large, flat radiator and get it as hot as possible while still being tolerable.
 
@@ -15,7 +15,7 @@ The collapsible radiator panels are designed to be effective in space, and thus 
 
 **All** radiators are less effective in space, so be sure to test your craft in both environments before venturing into deep space or you may find misfortune.
 
-###Folding Radiators
+# ###Folding Radiators
 
 ![](http://i.imgur.com/2zgWT0u.png)
 ![](http://i.imgur.com/mgQAGTb.png)
