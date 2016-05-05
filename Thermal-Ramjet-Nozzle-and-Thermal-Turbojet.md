@@ -1,4 +1,4 @@
-# Overview
+### Overview
 Chemical-fueled rockets derive their thrust from a chemical reaction that produces heat and pressure inside the rocket nozzle. Instead of pumping fuel into the rocket nozzle like a typical chemical rocket, these rocket nozzles simply include a heat exchanger connected to a [[reactor|Reactors]]; they derive their thrust from the high temperature of the reactor.
 
 As such, these rocket nozzles may produce almost innumerable combinations of thrust and specific impulse depending upon the reactor that they are connected to and the reaction mass you're using.  All sizes of thermal nozzle and turbojet function exactly the same, but they will suffer a large penalty if attached to the wrong-sized reactor.
@@ -28,6 +28,8 @@ The available options are:
 ### Thermal Turbojets
 
 ![](http://i.imgur.com/2x9ZYuU.png)
+
+-------------------------------------------------------------
 
 The thermal turbojet operates on a similar principle to the thermal rocket.  However, instead of using an onboard reaction mass, it uses the atmosphere as propellant.  Since they do not combust anything, they will function on any planetary body that has an atmosphere, regardless of whether it has oxygen.  Thus, the thermal turbojet requires no fuel of it's own and can fly as long as the attached reactor has fuel, which can be several years in the case of a nuclear reactor.  They will automatically throttle themselves based on the amount of intake air you are getting, so unlike regular turbojets they will not flame out under most conditions.
 
