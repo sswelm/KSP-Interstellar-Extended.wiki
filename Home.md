@@ -60,9 +60,9 @@ In KSP Interstellar Extended , reactors produce [[Thermal Power]], which is cons
 
 ### Electrical Generators
 
-* [Charged Particles Electric Generator] - advanced generator for reactors that produce charged particles.
-* [Thermal Electric Generator] - generator designed for reactors that generates lot of heat.
-* [Super Capacitor] - power bank that can unleash huge amount of energy in short burst.
+* [Charged Particles Electric Generator](wiki/Charged Particles Electric Generator) - advanced generator for reactors that produce charged particles.
+* [Thermal Electric Generator](wiki/Thermal Electric Generator) - generator designed for reactors that generates lot of heat.
+* [Super Capacitor](wiki/Super Capacitor) - power bank that can unleash huge amount of energy in short burst.
 
 ### FTL Propulsion
 
