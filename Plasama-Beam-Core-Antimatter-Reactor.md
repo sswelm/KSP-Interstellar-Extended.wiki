@@ -11,7 +11,11 @@ Powering these beasts requires antimatter. Antimatter is difficult to collect , 
 
 ---------------------------------------------------------
 
-### 1.25 m Antimatter Reactor
+[Fusion Reactor Outputs](http://i.imgur.com/jNrLBZR.png)
+
+---------------------------------------------------------
+
+###  1.25 m Antimatter Reactor
 * **Mass:** 2 t
 * **Core Temperature:** 6698 K / 140,278 K
 * **Power Output:** 5 GW / 15 GW
