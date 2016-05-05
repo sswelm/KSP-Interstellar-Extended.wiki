@@ -83,10 +83,10 @@ The effectiveness of an electric generator is primarily determined by its percen
 
 ### Resource Gathering
 
-* [[Antimatter Collectors]] - Gather Antimatter from radiation belts
-* [[Atmospheric Scoop]] - ( and large Radial Atmospheric Scoop ) Scoop resources from the local atmosphere
-* [[ISRU Refinery]] ( and 3,75m , 2,5m ) - Resource gathering from planetary surfaces
-* [[Microwave Power Transceivers]] - Transmit or receive microwave beamed power
+* [Antimatter Collector](wiki/Antimatter Collector) - Gather Antimatter from radiation belts
+* [Atmospheric Scoop](wiki/Atmospheric Scoop) - ( and large Radial Atmospheric Scoop ) Scoop resources from the local atmosphere
+* [ISRU Refinery](wiki/ISRU Refinery) ( and 3,75m , 2,5m ) - Resource gathering from planetary surfaces
+* [Microwave Power Transceivers](wiki/Microwave Power Transceivers) - Transmit or receive microwave beamed power
 
 ### Resource Storage
 
