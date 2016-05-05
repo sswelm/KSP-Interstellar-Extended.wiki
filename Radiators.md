@@ -31,3 +31,4 @@ The collapsible radiator panels are designed to be effective in space, and thus 
 
 ![](http://i.imgur.com/khruipD.png)
 ![](http://i.imgur.com/0Na7Ael.png)
+![](http://i.imgur.com/s8eufuw.png)
