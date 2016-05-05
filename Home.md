@@ -43,7 +43,9 @@ KSPI-E is fully integrated with [Community Tech Tree](http://forum.kerbalspacepr
 * [TORY Nuclear Ramjet Engine](wiki/TORY Nuclear Ramjet Engine) - nuclear open cycle engine.
 * [VX-500 VASIMR Engine](wiki/VX 500 VASIMR Engine) - Ion engine.
 
-### Energy Production ### - **Reactors** are devices that are designed to use up some fuel in order to create heat. In this sense, a reactor could be anything from a bonfire to an antimatter reactor. The power output of a reactor is ultimately determined by the energy density of the fuel; in space travel it is important to maximize energy density in order to keep weight to a minimum.
+### Energy Production
+
+**Reactors** are devices that are designed to use up some fuel in order to create heat. In this sense, a reactor could be anything from a bonfire to an antimatter reactor. The power output of a reactor is ultimately determined by the energy density of the fuel; in space travel it is important to maximize energy density in order to keep weight to a minimum.
 In KSP Interstellar Extended , reactors produce [[Thermal Power]], which is consumed by either [[electrical generators]] to produce [[MegaJoules]], or [[thermal rockets and turbojets|Thermal Rocket Nozzle and Thermal Turbojet]] to produce thrust.  Generators and thermal rockets **MUST** be attached directly to a reactor in order to function.
 
 * [Pebble Bed Reactor](wiki/Pebble Bed Reactor) - Basic fission reactor.
