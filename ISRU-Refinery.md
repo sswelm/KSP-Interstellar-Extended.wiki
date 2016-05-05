@@ -77,4 +77,4 @@ Resource | Power Consumption (Land) (MW) | Power Consumption (Ocean) (MW)
 [[ThF4]] | 10 | 0.001
 
 ## Flowchart of available reactions
-![Flowchart of available reactions](http://i.imgur.com/g6pyZnU.png)
+![](http://i.imgur.com/7a4f9yb.jpg)
