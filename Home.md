@@ -92,7 +92,7 @@ The effectiveness of an electric generator is primarily determined by its percen
 
 
 * [Antimatter Tanks](wiki/Antimatter Tanks) -  Store Antimatter.
-* [[Deuterium/Tritium Radial Cyrostat]] - Store Deuterium and Tritium.
+* [Cyrostats](wiki/Cyrostats) - Store resources at cryogenic temperatures
 * [[Deuterium/Tritium/Helium3 Cyrostat]] - Store Deuterium and Tritium and Helium.
 * [[Deuterium Tritium Cryostat]] - Store Liquid Deuterium/Tritium at cryogenic temperatures
 * [[Lithium Tank]] - Store Lithium
