@@ -1,4 +1,10 @@
 ![](http://i.imgur.com/6MZKRuO.png)
 
 --------------------------------------------------------
-[Antimatter Reactor ( wikipedia )](https://en.wikipedia.org/wiki/Antimatter_rocket)
+[Antimatter Reactors ( wikipedia )](https://en.wikipedia.org/wiki/Antimatter_rocket) are the last to be unlocked, and provide some of the best end-game performance. They operate counter-intuitively compared to fission and fusion reactors. They are also more flexible than either fission or fusion reactors, and thus have no minimum power output.
+
+Their core temperatures are inferior to upgraded fusion reactors, which you will gain access to when you unlock antimatter. However, they provide so much more power for their mass that they are still very effective in any situation that requires a high level of thrust. If you require more fuel efficiency, they also can be used to power the high-efficiency plasma engines, which provide very respectable amounts of thrust at these power levels. Once upgraded, they outclass every other reactor in both core temperature and power production and therefore offer superior performance in every way.
+
+All of the antimatter reactors are powerful enough to launch payloads to orbit using only thermal rockets, and thus can be used in high-efficiency SSTO rockets and spaceplanes, provided you have a way to fuel them with antimatter on the ground.
+
+Powering these beasts requires antimatter. Antimatter is difficult to collect ,  It must be created in a science lab or collected by an orbital collector farm. A thousand or so units of antimatter should be sufficient for most short-term missions. Unlike fission or fusion reactors, antimatter reactors will only consume antimatter when necessary, so you can get by with very little if you only perform a small amount of burns. It is recommended to provide a secondary power source such as a fission or fusion reactor in order to power the antimatter containment devices. Otherwise, you are likely to burn up your entire antimatter supply powering the containment devices during the long transfers.
