@@ -7,8 +7,7 @@ Science Labs can do many things, most of them require two Kerbals to do.
 * [[Centrifuge Deuterium|Science-Lab#activate-centrifuge]]
 * [[Research Science|Science Lab#begin-research]]
 * [[Reprocess Nuclear Fuel|Science-Lab#reprocess-nuclear-fuel]]
-* [[Command Module for the IR Telescope's Direct Planetary Observation Mission|IR Telescope]]
-* Extra room for toothbrushes and snacks.
+* [Command Module for the IR Telescope's Direct Planetary Observation Mission](IR Telescope)
 
 ## Summary of Part Options
 
