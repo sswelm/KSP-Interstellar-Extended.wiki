@@ -79,3 +79,4 @@ Resource | Power Consumption (Land) (MW) | Power Consumption (Ocean) (MW)
 ## Flowchart of available reactions
 
 ![](http://i.imgur.com/7a4f9yb.jpg)
+http://i.imgur.com/7a4f9yb.jpg
