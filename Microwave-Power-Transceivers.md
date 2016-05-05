@@ -7,7 +7,6 @@
 1. [[Transmitting Power|Microwave-Power-Transceivers#transmitting-power]]
 1. [[Relaying Power|Microwave-Power-Transceivers#relaying-power]]
 1. [[Receiving Power|Microwave-Power-Transceivers#receiving-power]]
-1. [[Part Stats|Microwave-Power-Transceivers#part-stats]]
 
 ## Overview
 Microwave power transmission uses high-energy beams of microwaves to transmit electrical power over vast distances.  Any excess [[MegaJoules]] produced by a ship can be transmitted by a Microwave Transceiver set to transmit mode.  This power will be broadcast to all ships that have line-of-sight of the transmitting ship. This power can be collected by a receiver.  Additionally, you can set a transceiver to relay mode so that it acts as a relay, bouncing microwave beams off of them in order to give line-of-sight to vessels that could not otherwise see each other.
