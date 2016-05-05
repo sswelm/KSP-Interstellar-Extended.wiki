@@ -37,7 +37,7 @@ KSPI-E is fully integrated with [Community Tech Tree](http://forum.kerbalspacepr
 * [Direct Cycle Nuclear Turbojet](wiki/Direct Cycle Nuclear Turbojet) - Atomic engine suitable for spaceplanes.
 * [Magnetic Nozzle](wiki/Magnetic Nozzle) - Advenced electric engine that uses electromagnetic field.
 * [Magneto Inertial Fusion Engine](wiki/Magneto Inertial Fusion Engine) - Cheap fusion Engine.
-* [Solid NTR NERVA] - Basic nuclear engine.
+* [Solid NTR NERVA](wiki/Solid NTR NERVA) - Basic nuclear engine.
 * [Thermal Launch Nozle] - Another thermal rocket designed for launches.
 * [Tokamak Fusion Engine] - Fusion engine with buildin reactor.
 * [TORY Nuclear Ramjet Engine] - nuclear open cycle engine.
