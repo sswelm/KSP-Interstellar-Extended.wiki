@@ -18,7 +18,7 @@ To conduct this kind of mission, there are four criteria which must be satisfied
 
 1. The craft must have either ** a manned [[science laboratory]] or [[Computer Core]]**.  
 
-2. The craft must be in a **stable orbit around [Kerbol](http://wiki.kerbalspaceprogram.com/wiki/Kerbol) ** at a distance of at least 550 AU (equal to 7500Gm altitude from [Kerbol](http://wiki.kerbalspaceprogram.com/wiki/Kerbol)).  Orbital eccentricity should be approximately ~1 and there should be ~0 degree inclination.  If you travel out to this location using the [Alcubierre Drive](wiki/Warp Drives) then this may mean having to scrub off over 9km/s of delta-v.  A suitably high-powered engine will be necessary. This distant orbit is what allows the telescope to use the gravitational field of Kerbol to magnify images of nearby solar systems.
+2. The craft must be in a **stable orbit around [Kerbol](http://wiki.kerbalspaceprogram.com/wiki/Kerbol) ** at a distance of at least 550 AU (equal to 7500Gm altitude from [Kerbol](http://wiki.kerbalspaceprogram.com/wiki/Kerbol)).  Orbital eccentricity should be approximately ~1 and there should be ~0 degree inclination.  If you travel out to this location using the [Alcubierre Drive](Warp Drives) then this may mean having to scrub off over 9km/s of delta-v.  A suitably high-powered engine will be necessary. This distant orbit is what allows the telescope to use the gravitational field of Kerbol to magnify images of nearby solar systems.
 
 3. **[[Liquid Helium]]**. A cryostat will last ~700 earth-days when powered. This boil-off is constant, regardless of the state of the telescope, so you'll need to get out to that distant orbit quickly.
 
