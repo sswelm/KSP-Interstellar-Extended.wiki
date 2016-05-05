@@ -1,3 +1,7 @@
+![](http://i.imgur.com/u4GoxQN.png)
+
+-----------------------------------------------------------------------
+
 1. [[Overview|Microwave-Power-Transceivers#overview]]
 1. [[Transmitting Power|Microwave-Power-Transceivers#transmitting-power]]
 1. [[Relaying Power|Microwave-Power-Transceivers#relaying-power]]
