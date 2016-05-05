@@ -90,22 +90,14 @@ The effectiveness of an electric generator is primarily determined by its percen
 
 ### Resource Storage
 
-
 * [Antimatter Tanks](wiki/Antimatter Tanks) -  Store Antimatter.
 * [Cyrostats](wiki/Cyrostats) - Store resources at cryogenic temperatures
-* [[Lithium Tank]] - Store Lithium
-* [[Helium-3 Tank]] - Store Helium-3
-* [[Helium Cryostat]] - holds [[Liquid Helium]] for cooling scientific instruments
-* [[UF4 Tank]], [[ThF4 Tank]], or [[Uranium Nitride Tank]] - Store fission fuels
-* [[Water Storage Tank]]
-* [[Ammonia Storage Tank]]
 
 ### Science
 
-* [[IR Telescope]] - explore the [distant reaches of the universe](https://en.wikipedia.org/wiki/Hubble_deep_field) with this Infra-red Telescope
-* [[Computer Core]] - Computerized control part that can become artificially intelligent and perform its own science research.
-* [[Science Lab]] - Perform science research, produce antimatter or centrifuge deuterium
-* [[Double-C Seismic Accelerometer]] - Preform impactor type experiments.  Replaces stock accelerometer function.
+* [IR Telescope](wiki/IR Telescope) - explore the [distant reaches of the universe ( wikipedia )](https://en.wikipedia.org/wiki/Hubble_deep_field) with this Infra-red Telescope
+* [Computer Core](wiki/Computer Core) - Computerized control part that can become artificially intelligent and perform its own science research.
+* [Science Laboratory](wiki/Science Laboratory) - Perform science research, produce antimatter or centrifuge deuterium
 
 ### Thermal Management
 
