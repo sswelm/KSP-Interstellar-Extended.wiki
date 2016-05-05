@@ -1,5 +1,7 @@
 ![](http://i.imgur.com/Pg1ARvc.png)
 
+-------------------------------------------------------------
+
 ### Principles
 
 A [solar sail ( wikipedia )](https://en.wikipedia.org/wiki/Solar_sail) allows a spacecraft to propel itself using radiation pressure alone, removing the need to carry any reaction mass, and simply using the deflection of photon energy to provide thrust.
