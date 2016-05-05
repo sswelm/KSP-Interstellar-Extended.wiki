@@ -15,21 +15,21 @@ Powering these beasts requires antimatter. Antimatter is difficult to collect , 
 
 ---------------------------------------------------------
 
-1.25 m Antimatter Reactor
+**1.25 m Antimatter Reactor**
 * Mass: 2 t
 * Core Temperature: 6698 K / 140,278 K
 * Power Output: 5 GW / 15 GW
 * Consumption: 0.1385 mg per second / 0.4155 mg per second
 * Runtime on 1000 mg of Antimatter: 2 hours 20 seconds / 40 minutes 7 seconds
 
-2.5 m Antimatter Reactor
+**2.5 m Antimatter Reactor**
 * Mass: 16 t
 * Core Temperature: 15,012 K / 409,977 K
 * Power Output: 40 GW / 120 GW
 * Consumption: 1.108 mg per second / 3.324 mg per second
 * Runtime on 1000 mg of Antimatter: 15 minutes 3 seconds / 5 minutes 1 second
 
-3.75 m Antimatter Reactor
+**3.75 m Antimatter Reactor**
 * Mass: 54 t
 * Core Temperature: 22,922 K / 646,146 K
 * Power Output: 135 GW / 405 GW
