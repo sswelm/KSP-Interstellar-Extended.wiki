@@ -54,9 +54,9 @@ In KSP Interstellar Extended , reactors produce [[Thermal Power]], which is cons
 * [Open Cycle Gas Core Reactor](wiki/Open Cycle Gas Core Reactor) - Nuclear reactor with great thermal power.
 * [Magnetic Confinement Fusion Reactor](wiki/Magnetic Confinement Fusion Reactor) - Basic fusion reactor.
 * [Magneto Inertial Fusion Reactor](wiki/Magneto Inertial Fusion Reactor) - small version of fusion reactor.
-* [IXS Magnetic Confinement Fusion Reactor] - Advanced fusion reactor with integrated generator.
-* [Antimatter Initiated Fusion Reactor] - Fusion reactor that uses antimatter to start fission proces.
-* [Plasama Beam Core Antimatter Reactor] - Antimatter Reactor.
+* [IXS Magnetic Confinement Fusion Reactor](wiki/IXS Magnetic Confinement Fusion Reactor) - Advanced fusion reactor with integrated generator.
+* [Antimatter Initiated Fusion Reactor](wiki/Antimatter Initiated Fusion Reactor) - Fusion reactor that uses antimatter to start fission proces.
+* [Plasama Beam Core Antimatter Reactor](wiki/Plasama Beam Core Antimatter Reactor) - Antimatter Reactor.
 
 ### Electrical Generators
 
