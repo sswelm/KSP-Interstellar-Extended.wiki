@@ -22,3 +22,6 @@ The collapsible radiator panels are designed to be effective in space, and thus 
 ![](http://i.imgur.com/mgQAGTb.png)
 
 ### Fixed Radiators
+
+![]( http://i.imgur.com/7LMGsa8.png)
+![](http://i.imgur.com/GDG5qDE.png)
