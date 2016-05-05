@@ -50,7 +50,7 @@ In KSP Interstellar Extended , reactors produce [[Thermal Power]], which is cons
 
 * [Pebble Bed Reactor](wiki/Pebble Bed Reactor) - Basic fission reactor.
 * [Molten Salt Reactor](wiki/Molten Salt Reactor) - Nuclear reactor with liquid core.
-* [Dusty Plasma Fission Fragment Reactor] - advanced fission reactor.
+* [Dusty Plasma Fission Fragment Reactor](wiki/Dusty Plasma Fission Fragment Reactor) - advanced fission reactor.
 * [Open Cycle Gas Core Reactor] - Nuclear reactor with great thermal power.
 * [Magnetic Confinement Fusion Reactor ] - Basic fusion reactor.
 * [Magneto Inertial Fusion Reactor] - small version of fusion reactor.
