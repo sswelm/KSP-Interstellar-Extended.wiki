@@ -18,5 +18,4 @@ The collapsible radiator panels are designed to be effective in space, and thus 
 ###Folding Radiators
 
 ![](http://i.imgur.com/2zgWT0u.png)
-
 ![](http://i.imgur.com/mgQAGTb.png)
