@@ -1,4 +1,4 @@
-### 1. [Folding Radiators](###Folding Radiators).
+1. [Folding Radiators](###Folding Radiators).
 
 
 ---------------------------------------------------
