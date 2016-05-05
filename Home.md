@@ -49,7 +49,7 @@ KSPI-E is fully integrated with [Community Tech Tree](http://forum.kerbalspacepr
 In KSP Interstellar Extended , reactors produce [[Thermal Power]], which is consumed by either [[electrical generators]] to produce [[MegaJoules]], or [[thermal rockets and turbojets|Thermal Rocket Nozzle and Thermal Turbojet]] to produce thrust.  Generators and thermal rockets **MUST** be attached directly to a reactor in order to function.
 
 * [Pebble Bed Reactor](wiki/Pebble Bed Reactor) - Basic fission reactor.
-* [Molten Salt Reactor] - Nuclear reactor with liquid core.
+* [Molten Salt Reactor](wiki/Molten Salt Reactor) - Nuclear reactor with liquid core.
 * [Dusty Plasma Fission Fragment Reactor] - advanced fission reactor.
 * [Open Cycle Gas Core Reactor] - Nuclear reactor with great thermal power.
 * [Magnetic Confinement Fusion Reactor ] - Basic fusion reactor.
