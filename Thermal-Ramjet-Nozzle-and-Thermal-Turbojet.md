@@ -37,7 +37,7 @@ Thermal turbojets use integrated turbomachinery in order to compress the incomin
 
 The thermal turbojet can also be upgraded to a hybrid thermal rocket, at which point it is capable of toggling to an internal fuel source.  In this mode, it functions identically to a thermal rocket nozzle.  This makes it the thermal equivalent of a RAPIER engine and is ideal for spaceplanes.
 
-## Chart
+### Chart
 |Fission (Uranium)|Thermal Power /MW|Thrust /kN|Specific Impulse /s|Reactor Mass /t|Nozzle Mass /t|TWR  |
 | --------------- | ---------------:| --------:| -----------------:| -------------:| ------------:| ---:|
 |62.5cm (Basic)   |1.5              |0.33      |915                |0.34           |0.11          |0.08 |
