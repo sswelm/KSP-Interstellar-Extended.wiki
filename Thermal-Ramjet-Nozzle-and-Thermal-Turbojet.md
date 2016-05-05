@@ -1,9 +1,9 @@
 ### Overview
-Chemical-fueled rockets derive their thrust from a chemical reaction that produces heat and pressure inside the rocket nozzle. Instead of pumping fuel into the rocket nozzle like a typical chemical rocket, these rocket nozzles simply include a heat exchanger connected to a [[reactor|Reactors]]; they derive their thrust from the high temperature of the reactor.
+Chemical-fueled rockets derive their thrust from a chemical reaction that produces heat and pressure inside the rocket nozzle. Instead of pumping fuel into the rocket nozzle like a typical chemical rocket, these rocket nozzles simply include a heat exchanger connected to a [reactor](### Energy Production); they derive their thrust from the high temperature of the reactor.
 
 As such, these rocket nozzles may produce almost innumerable combinations of thrust and specific impulse depending upon the reactor that they are connected to and the reaction mass you're using.  All sizes of thermal nozzle and turbojet function exactly the same, but they will suffer a large penalty if attached to the wrong-sized reactor.
 
-**This part must be connected directly to a [[reactor|### Energy Production]] or [Thermal Receiver](Microwave Power Transceivers) in order to function**
+**This part must be connected directly to a [reactor](### Energy Production) or [Thermal Receiver](Microwave Power Transceivers) in order to function**
 
 ### Thermal Ramjet Nozzle
 
