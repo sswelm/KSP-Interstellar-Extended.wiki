@@ -90,17 +90,17 @@ The effectiveness of an electric generator is primarily determined by its percen
 
 ### Resource Storage
 
-* [[Ammonia Storage Tank]]
-* [[Antimatter Containment Device Large]] - ( and Antimatter Containment Device Compact ) Store Antimatter.
+
+* [Antimatter Tanks](wiki/Antimatter Tanks) -  Store Antimatter.
 * [[Deuterium/Tritium Radial Cyrostat]] - Store Deuterium and Tritium.
 * [[Deuterium/Tritium/Helium3 Cyrostat]] - Store Deuterium and Tritium and Helium.
 * [[Deuterium Tritium Cryostat]] - Store Liquid Deuterium/Tritium at cryogenic temperatures
 * [[Lithium Tank]] - Store Lithium
 * [[Helium-3 Tank]] - Store Helium-3
 * [[Helium Cryostat]] - holds [[Liquid Helium]] for cooling scientific instruments
-* [[Small Antimatter Bottle]] - Store small amounts of Antimatter
 * [[UF4 Tank]], [[ThF4 Tank]], or [[Uranium Nitride Tank]] - Store fission fuels
 * [[Water Storage Tank]]
+* [[Ammonia Storage Tank]]
 
 ### Science
 
