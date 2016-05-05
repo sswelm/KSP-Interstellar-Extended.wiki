@@ -78,8 +78,8 @@ The effectiveness of an electric generator is primarily determined by its percen
 
 * [Dual Technique Magnetometer](wiki/Dual-Technique-Magnetometer) - Survey planetary magnetic fields and look for Antimatter in radiation belts.
 * [Gamma-Ray Spectrometer](wiki/Gamma-Ray Spectrometer) - Survey planets for Uranium and Thorium deposits.
-* [Liquid Chromatograph Mass Spectrometer] - Determine the composition of oceans.
-* [Gas Chromatograph Mass Spectrometer] - Determine the composition of atmosphere.
+* [Liquid Chromatograph Mass Spectrometer](wiki/Liquid Chromatograph Mass Spectrometer) - Determine the composition of oceans.
+* [Gas Chromatograph Mass Spectrometer](wiki/Gas Chromatograph Mass Spectrometer) - Determine the composition of atmosphere.
 
 ### Resource Gathering
 
