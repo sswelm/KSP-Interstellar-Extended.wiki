@@ -6,14 +6,14 @@
 
 The [In-Situ Resource Utilization (ISRU) ( wikipedia )](https://en.wikipedia.org/wiki/In_situ_resource_utilization) refinery is wonder of compact technology.  The main difference between refineries are that the small one does not have the resource extraction ability of the ISRU Refinery. They have many uses:
 
-* [Anthraquinone Process](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#anthraquinone-process)
-* [Electrolyse Aluminium](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#electrolyse-aluminium)
-* [Electrolyse Water](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#electrolyse-water)
-* [Monopropellant Production] (https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#produce-monopropellant)
-* [Reprocess Nuclear Fuel](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#reprocess-nuclear-fuel)
-* [Sabatier Process](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#begin-sabatier-isru)
-* [Uranium Ammonolysis](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#uranium-ammonolysis)
-* [Resource Extraction](https://github.com/FractalUK/KSPInterstellar/wiki/ISRU-Refinery#resource-extraction) _(ISRU Only)_
+* [Anthraquinone Process](#anthraquinone-process)
+* [Electrolyse Aluminium](#electrolyse-aluminium)
+* [Electrolyse Water](#electrolyse-water)
+* [Monopropellant Production] (#produce-monopropellant)
+* [Reprocess Nuclear Fuel](#reprocess-nuclear-fuel)
+* [Sabatier Process](#begin-sabatier-isru)
+* [Uranium Ammonolysis](#uranium-ammonolysis)
+* [Resource Extraction](#resource-extraction) 
 
 ## Summary of Part Options
 
