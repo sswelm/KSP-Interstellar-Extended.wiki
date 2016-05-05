@@ -9,3 +9,7 @@ Fission reactors have two fuel modes: Uranium and Thorium. Thorium reactors prod
 Reactors can be shut down via an EVA. They will also automatically shut down if waste heat on your vessel exceeds 95%. Shut down reactors enter a cooling state, where they will produce 10% of the maximum thermal power, which gradually decays down to 0% over several days. Once they are cooled completely, they can be refueled, have their fuel type swapped, or restarted using the context menu with an EVA kerbal.
 
 Reactors can also use thorium tetraflouride, using ThF4 gives increased power over UF4 but has drawbacks in that its output will decline over time meaning that it should not be used for unmanned long range craft. Its increased performance comes with increase maintenance in the form of fuel reprocessing using the ISRU. 
+
+---------------------------------------------------
+
+![Reactor Outputs](http://i.imgur.com/Sk6JrMS.png)
