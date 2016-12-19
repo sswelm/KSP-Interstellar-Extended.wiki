@@ -5,7 +5,7 @@ The object  of beamed power is to transfer power from vessels/rovers  with high 
 
 There are serval key advantage of using beamed power. 
 * Mass savings. Reactor and their power generators are heavy. 
-* Cost saves. It saves funds as it becomes more economical than hauling your own power supply into orbit or down a planet or moon.
+* Cost savings. It saves funds as it becomes more economical than hauling your own power supply into orbit or down a planet or moon.
 * Improved safety. You can keep you nuclear reactors safely on the ground and still benefit from their power. 
 * High performance. Thanks to its ability concentrate a lot of power, it has the potential for unreasonable levels of performance which would not be possible with onboard reactors. 
 * Extend the utilization of reactors after the main purpose is finished
