@@ -10,6 +10,8 @@ There are serval key advantage of using beamed power.
 * High performance. Thanks to its ability concentrate a lot of power, it has the potential for unreasonable levels of performance which would not be possible with onboard reactors. 
 * Extend the utilization of reactors after the main purpose is finished
 
+# Beamed Power Functions
+
 In KSPI-E we differentiate between several types of beamed power at part might do
 
 **Transmitting**. Transmitting means the supply of beamed power into the beamed power network. You don’t set a transmitter to a particular target, or aim it in a particular direction, just activating the Transmit button is enough. A transmitter capable part must either be connected directly to a beam generator or has an onboard integrated beam generator before it is allowed to transmit beamed power. The overall efficiency of a beamed power transmission dependents on many variables, first the electrical power needs to be converted to beam in a specific wavelength. This is called Wall to Beam efficiency. In general, the efficiency is higher for longer wavelength (like microwave) , specialized transmitter parts and in campaign on your unlocked tech nodes (for more details see Wavelengths). After the beamed power is transmitted into the network, the effective beamed power depends on a combination of distance, transmitter aperture an receiver diameter and the receiver beamed power to electric power efficiency. Part that are capable of transmitting tend to be heavier due to the required targeting actuators and rigid structure. A not so obvious secondary usage of part capable of transmitting beamed power is the ability to be used for transmitting science data at solar to interstellar ranges.
