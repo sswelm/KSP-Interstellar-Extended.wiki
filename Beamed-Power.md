@@ -8,7 +8,7 @@ There are serval key advantage of using beamed power.
 * Cost savings. It saves funds as it becomes more economical than hauling your own power supply into orbit or down a planet or moon.
 * Improved safety. You can keep you nuclear reactors safely on the ground and still benefit from their power. 
 * High performance. Thanks to its ability concentrate a lot of power, it has the potential for unreasonable levels of performance which would not be possible with onboard reactors. 
-* Extend the utilization of reactors after the main purpose is finished
+* Improved utilisation. Extend the utilization of expansive reactors after the main purpose is completed
 
 # Beamed Power Functions
 
