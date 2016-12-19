@@ -4,11 +4,11 @@ First  attempt to describe KSPI-E beamed power
 The object  of beamed power is to transfer power from vessels/rovers  with high availability of power, to vessels/rovers with low availability. 
 
 There are serval key advantage of using beamed power. 
-1. Mass savings. Reactor and their power generators are heavy
-2. Cost saves. It saves funds as it becomes more economical than hauling your own power supply into orbit or down a planet or moon.
-3. Improved safety. You can keep you nuclear reactors safely on the ground and still benefit from their power. 
-4. High performance. Thanks to its ability concentrate a lot of power, it has the potential for unreasonable levels of performance which would not be possible with onboard reactors. 
-5. Extend the utilization of reactors after the main purpose is finished
+* Mass savings. Reactor and their power generators are heavy. 
+* Cost saves. It saves funds as it becomes more economical than hauling your own power supply into orbit or down a planet or moon.
+* Improved safety. You can keep you nuclear reactors safely on the ground and still benefit from their power. 
+* High performance. Thanks to its ability concentrate a lot of power, it has the potential for unreasonable levels of performance which would not be possible with onboard reactors. 
+* Extend the utilization of reactors after the main purpose is finished
 
 In KSPI-E we differentiate between several types of beamed power at part might do
 
