@@ -25,7 +25,11 @@ In KSPI-E we currently differentiate between 4 kind of modes op operation  at be
 # Beamed Power Efficiencies
 The overall efficiency of a beamed power transmission depends on many variables, first the electrical power needs to be converted to beam in a specific wavelength. This is called Wall to Beam efficiency. In general, the efficiency is higher for longer wavelength (like microwave), specialized transmitter parts and in campaign mode, on your unlocked tech nodes. After the beamed power is transmitted into the network, the effective beamed power depends on a combination of distance, transmitter aperture an receiver diameter and the receiver beamed power to electric power efficiency. 
 
-The combination Beam Wavelength and Transmitter aperture diameter determines how tight a wavelenth will remain, the shorter the wavelength, and lighter the diamter, the smaller the effective spotsize. As long as the spotsize is smaller than the receiver diameter, it will receive all beamed power. When the spotsize is larger than the effective diameter of the receiver, it cannot receive all beamed power, but because the beamed energy is mainly focused in the center, even if the receiver diameter it twise as small as the spotsize, it still receive half of the total beamed energy. (For example a receiver with a diameter of 5m will still receive 50% of beamed power when the spotsize is 10m in diameter).
+The combination Beam Wavelength and Transmitter aperture diameter determines how tight a wavelenth will remain, the shorter the wavelength, and lighter the diamter, the smaller the effective spotsize. 
+
+**Spot size = distance-to-spot * wavelength / (aperture diameter)**
+
+As long as the spotsize is smaller than the receiver diameter, it will receive all beamed power. When the spotsize is larger than the effective diameter of the receiver, it cannot receive all beamed power, but because the beamed energy is mainly focused in the center, even if the receiver diameter it twise as small as the spotsize, it still receive half of the total beamed energy. (For example a receiver with a diameter of 5m will still receive 50% of beamed power when the spotsize is 10m in diameter).
 
 ## Mk1/Mk2 Thermal Power Receiver
 
