@@ -61,6 +61,6 @@ And there we have it - the first bits of regolith have been succesfully drilled.
 
 ![Image of a regolith lander post offline collection](images/regolith-collection/regolith-drill-offline.jpg)
 
-If you come back a few hours later, you might just find that the regolith tanks are full! Now it's up to you what you do with it - you could transport it to a nearby base and process it there, land a processing lander with an ISRU refinery nearby and connect them up, you could have even made your drill rig have an ISRU refinery already built in, so that it would now essentially be a small regolith processing outpost on Mun etc. The possibilities are endless.
+If you come back a few hours later, you might just find that the regolith tanks are full! Now it's up to you what you do with it - you could transport it to a nearby base and process it there, land a processing lander with an [ISRU refinery](wiki/ISRU Refinery) nearby and connect them up, you could have even made your drill rig have an ISRU refinery already built in, so that it would now essentially be a small regolith processing outpost on Mun etc. The possibilities are endless.
 
 ***
