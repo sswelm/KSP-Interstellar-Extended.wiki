@@ -2,7 +2,7 @@
 [Regolith (wikipedia)](https://en.wikipedia.org/wiki/Regolith) is the loose layer of material covering solid celestial bodies. It can be thought of as the 'soil' of the planet, although technically there are some differences between soil and regolith. It contains various useful elements that could be exploited in [ISRU processes](https://en.wikipedia.org/wiki/In_situ_resource_utilization). Regolith on different celestial bodies can be rich in various elements that are rare on Earth due to the regolith there being bombarded by solar wind (charged particles emitted from the sun which Earth is mostly shielded from by its magnetosphere).
  
 In KSP Interstellar-Extended, regolith is a resource that can be mined on solid bodies and then converted in the [ISRU refinery] to many different useful resources. It can currently be mined only on bodies without atmosphere (so it can be mined on Mun in stock KSP star system, for example, but not on Kerbin or other bodies with an atmosphere).
-------------------------------------------------------
+***
 ## Use of regolith  
 
 Regolith contains many useful components that can be processed in the [ISRU refinery](wiki/ISRU Refinery). Hydrogen, Carbon Monoxide and Carbon Dioxide, Methane, Nitrogen, Helium-3 and Helium-4 and even Water can be processed out of regolith at various rates. This makes it a very useful resource that can be exploited to provide fuel or life-support materials. To give you an idea about the abundance of the components in regolith, see the image below.
