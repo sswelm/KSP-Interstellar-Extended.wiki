@@ -7,7 +7,9 @@ In KSP Interstellar-Extended, regolith is a resource that can be mined on solid 
 
 Regolith contains many useful components that can be processed in the [ISRU refinery](wiki/ISRU Refinery). Hydrogen, Carbon Monoxide and Carbon Dioxide, Methane, Nitrogen, Helium-3 and Helium-4 and even Water can be processed out of regolith at various rates. This makes it a very useful resource that can be exploited to provide fuel or life-support materials. To give you an idea about the abundance of the components in regolith, see the image below.
 ![Image of a regolith component ratios](http://i.imgur.com/lpaE1Ah.png)
-------------------------------------------------------
+
+***
+
 ## Mining regolith  
 
 Regolith mining is done by the regolith mining drill. The vessel it is on needs to be in contact with ground, on a planet with no atmosphere. The drill needs to be deployed and activated. It will collect regolith automatically afterwards and will do so even when the vessel is not in focus - so you can easily set up an automated mining base and come back to it much later. Be sure to provide proper cooling, as regolith drills produce waste heat. And supply the drills with the power needed (currently 5 MJs per drill - this can be tuned in the part config if you are so inclined).
