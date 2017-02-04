@@ -24,6 +24,7 @@ Additionally, each planet is bound to have some hotspots - places where the rego
 ## Example mining operation  
 
 Let's say we want to mine the regolith on the Mun. Maybe it's going to be a part of our long-term Mun colonization mission.
+
 ![Image of a regolith drill](images/regolith-collection/regolith-drill.jpg)
 
 The part above is the one you definitely need for mining regolith. The clue is in the name.
