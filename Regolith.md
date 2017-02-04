@@ -25,6 +25,7 @@ Additionally, each planet is bound to have some hotspots - places where the rego
 
 Let's say we want to mine the regolith on the Mun. Maybe it's going to be a part of our long-term Mun colonization mission.
 ![Image of a regolith drill](images/regolith-collection/regolith-drill.jpg)
+
 The part above is the one you definitely need for mining regolith. The clue is in the name.
 ![Image of a basic regolith mining rig](images/regolith-collection/craft-with-regolith-tanks.jpg)
 So let's build some basic regolith lander. Be sure to provide it with MJ power (e.g. reactor+generator combo, or perhaps beamed power receivers), proper cooling (remember, drills produce waste heat) and most importantly, some regolith holding tanks.
