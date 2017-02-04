@@ -13,11 +13,14 @@ Regolith contains many useful components that can be processed in the [ISRU refi
 ## Mining regolith  
 
 Regolith mining is done by the regolith mining drill. The vessel it is on needs to be in contact with ground, on a planet with no atmosphere. The drill needs to be deployed and activated. It will collect regolith automatically afterwards and will do so even when the vessel is not in focus - so you can easily set up an automated mining base and come back to it much later. Be sure to provide proper cooling, as regolith drills produce waste heat. And supply the drills with the power needed (currently 5 MJs per drill - this can be tuned in the part config if you are so inclined).
-------------------------------------------------------
+
+***
+
 ## Regolith abundance  
 
-Regolith is only available for mining on planets without atmosphere. There is some regolith sure to be found regardless of the specific location. But generally, the higher the terrain at your location, the more regolith is going to be there - so you might want to plop down your drill rigs in highlands rather than flats (though there's still going to be some regolith even at low altitudes). Additionally, each planet is bound to have some hotspots - places where the regolith is found in higher quantities. So you might want to use stock ore scanners (set so they're scanning for regolith) to find these and exploit them to your benefit. (But if you want to keep it simple, all you have to remember is - the higher your vessel is when landed, the better.)
-------------------------------------------------------
+Regolith is only available for mining on planets without atmosphere. There is some regolith sure to be found regardless of the specific location. But generally, the higher the terrain at your location, the more regolith is going to be there - so you might want to plop down your drill rigs in highlands rather than flats (though there's still going to be some regolith even at low altitudes). 
+Additionally, each planet is bound to have some hotspots - places where the regolith is found in higher quantities. So you might want to use stock ore scanners (set so they're scanning for regolith) to find these and exploit them to your benefit. (But if you want to keep it simple, all you have to remember is - the higher your vessel is when landed, the better.)
+
 ## Example mining operation  
 
 Let's say we want to mine the regolith on the Mun. Maybe it's going to be a part of our long-term Mun colonization mission.
@@ -42,4 +45,4 @@ And there we have it - the first bits of regolith have been succesfully drilled.
 ![Image of a regolith lander post offline collection](images/regolith-collection/regolith-drill-offline.jpg)
 If you come back a few hours later, you might just find that the regolith tanks are full! Now it's up to you what you do with it - you could transport it to a nearby base and process it there, land a processing lander with an ISRU refinery nearby and connect them up, you could have even made your drill rig have an ISRU refinery already built in, so that it would now essentially be a small regolith processing outpost on Mun etc. The possibilities are endless.
 
-
+***
