@@ -27,23 +27,41 @@ Let's say we want to mine the regolith on the Mun. Maybe it's going to be a part
 ![Image of a regolith drill](images/regolith-collection/regolith-drill.jpg)
 
 The part above is the one you definitely need for mining regolith. The clue is in the name.
+
 ![Image of a basic regolith mining rig](images/regolith-collection/craft-with-regolith-tanks.jpg)
+
 So let's build some basic regolith lander. Be sure to provide it with MJ power (e.g. reactor+generator combo, or perhaps beamed power receivers), proper cooling (remember, drills produce waste heat) and most importantly, some regolith holding tanks.
+
 ![Image of a small probe with stock ore detection capabilites](images/regolith-collection/stock-scanner.jpg)
+
 While you're preparing your mining rig, you might want to use the KSP stock ore detectors around your target planet (like on the tiny craft above), so that you know where would be the best spot to land. Set them to detect regolith, let them draw overlay and set the cutoff point to some reasonable percentage so that it's easy to see the hotspots.
+
 ![Image of a regolith distribution on Mun in this particular game](images/regolith-collection/regolith-distribution.jpg)
+
 The regolith distribution on Mun in this particular game looks like this. While there will be regolith everywhere we land, there are several hotspots.
+
 ![Image of a regolith lander orbiting Mun](images/regolith-collection/lander-in-orbit.jpg)
+
 Once your lander is in orbit (I leave the launcher and delivery to target orbit to your imagination), pick a good landing spot.
+
 ![Image of a regolith lander on Mun](images/regolith-collection/lander-with-good-view.jpg)
+
 Preferably somewhere with a good view!
+
 ![Image of a regolith drill extend-me notification](images/regolith-collection/regolith-drill-extend-note.jpg)
+
 Before you activate your drill, you have to extend it. Don't worry - if you forget, the drill will remind you.
+
 ![Image of a regolith lander with two drills extended](images/regolith-collection/regolith-drills-deployed.jpg)
+
 So here we are, with both drills extended. All that's left is to activate them.
+
 ![Image of a regolith lander drilling](images/regolith-collection/regolith-collecting-online.jpg)
+
 And there we have it - the first bits of regolith have been succesfully drilled. But see the rate? This is going to take a while. Thankfully, the regolith drill works when the vessel is out of focus as well! So feel free to leave the mining rig in this location as it is and go play with planes on Kerbin or plan your next missions. Once you come back to this vessel, you'll see it has been working hard on your behalf the whole time.
+
 ![Image of a regolith lander post offline collection](images/regolith-collection/regolith-drill-offline.jpg)
+
 If you come back a few hours later, you might just find that the regolith tanks are full! Now it's up to you what you do with it - you could transport it to a nearby base and process it there, land a processing lander with an ISRU refinery nearby and connect them up, you could have even made your drill rig have an ISRU refinery already built in, so that it would now essentially be a small regolith processing outpost on Mun etc. The possibilities are endless.
 
 ***
