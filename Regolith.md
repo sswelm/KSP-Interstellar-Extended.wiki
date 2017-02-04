@@ -14,8 +14,6 @@ Regolith contains many useful components that can be processed in the [ISRU refi
 
 Regolith mining is done by the regolith mining drill. The vessel it is on needs to be in contact with ground, on a planet with no atmosphere. The drill needs to be deployed and activated. It will collect regolith automatically afterwards and will do so even when the vessel is not in focus - so you can easily set up an automated mining base and come back to it much later. Be sure to provide proper cooling, as regolith drills produce waste heat. And supply the drills with the power needed (currently 5 MJs per drill - this can be tuned in the part config if you are so inclined).
 
-***
-
 ## Regolith abundance  
 
 Regolith is only available for mining on planets without atmosphere. There is some regolith sure to be found regardless of the specific location. But generally, the higher the terrain at your location, the more regolith is going to be there - so you might want to plop down your drill rigs in highlands rather than flats (though there's still going to be some regolith even at low altitudes). 
