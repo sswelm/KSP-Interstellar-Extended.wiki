@@ -4,16 +4,20 @@
 In KSP Interstellar-Extended, regolith is a resource that can be mined on solid bodies and then converted in the [ISRU refinery] to many different useful resources. It can currently be mined only on bodies without atmosphere (so it can be mined on Mun in stock KSP star system, for example, but not on Kerbin or other bodies with an atmosphere).
 ------------------------------------------------------
 ## Use of regolith
+
 Regolith contains many useful components that can be processed in the [ISRU refinery](wiki/ISRU Refinery). Hydrogen, Carbon Monoxide and Carbon Dioxide, Methane, Nitrogen, Helium-3 and Helium-4 and even Water can be processed out of regolith at various rates. This makes it a very useful resource that can be exploited to provide fuel or life-support materials. To give you an idea about the abundance of the components in regolith, see the image below.
 ![Image of a regolith component ratios](http://i.imgur.com/lpaE1Ah.png)
 ------------------------------------------------------
 ## Mining regolith
+
 Regolith mining is done by the regolith mining drill. The vessel it is on needs to be in contact with ground, on a planet with no atmosphere. The drill needs to be deployed and activated. It will collect regolith automatically afterwards and will do so even when the vessel is not in focus - so you can easily set up an automated mining base and come back to it much later. Be sure to provide proper cooling, as regolith drills produce waste heat. And supply the drills with the power needed (currently 5 MJs per drill - this can be tuned in the part config if you are so inclined).
 ------------------------------------------------------
 ## Regolith abundance
+
 Regolith is only available for mining on planets without atmosphere. There is some regolith sure to be found regardless of the specific location. But generally, the higher the terrain at your location, the more regolith is going to be there - so you might want to plop down your drill rigs in highlands rather than flats (though there's still going to be some regolith even at low altitudes). Additionally, each planet is bound to have some hotspots - places where the regolith is found in higher quantities. So you might want to use stock ore scanners (set so they're scanning for regolith) to find these and exploit them to your benefit. (But if you want to keep it simple, all you have to remember is - the higher your vessel is when landed, the better.)
 ------------------------------------------------------
 ## Example mining operation
+
 Let's say we want to mine the regolith on the Mun. Maybe it's going to be a part of our long-term Mun colonization mission.
 ![Image of a regolith drill](images/regolith-collection/regolith-drill.jpg)
 The part above is the one you definitely need for mining regolith. The clue is in the name.
