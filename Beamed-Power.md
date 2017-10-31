@@ -27,7 +27,7 @@ The overall efficiency of a beamed power transmission depends on many variables,
 
 The combination Beam Wavelength and Transmitter aperture diameter determines how tight a wavelength will remain, the shorter the wavelength, and larger the diameter, the smaller the effective spotsize. 
 
-**Spot size = distance-to-spot * wavelength / (aperture diameter)**
+**Spot size = 1.44 * distance-to-spot * wavelength / (aperture diameter)**
 
 As long as the spotsize is smaller than the receiver diameter, it will receive all beamed power. When the spotsize is larger than the effective diameter of the receiver, it cannot receive all beamed power, but because the beamed energy is mainly focused in the center, even if the receiver diameter it twice as small as the spotsize, it still receive half of the total beamed energy. (For example a receiver with a diameter of 5m will still receive 50% of beamed power when the spotsize is 10m in diameter).
 
