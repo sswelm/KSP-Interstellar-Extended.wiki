@@ -23,7 +23,7 @@ KSPI-E is fully integrated with [Community Tech Tree](http://forum.kerbalspacepr
 
 ## Navigation
 
-[KSPIE Filter Extensions]KSPIE-Filter-Extensions
+[KSPIE Filter Extension]KSPIE-Filter-Extensions
 
 
 ## Parts
