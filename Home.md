@@ -21,6 +21,11 @@ We attempt to portray both the amazing power of these technologies as well as th
 
 KSPI-E is fully integrated with [Community Tech Tree](http://forum.kerbalspaceprogram.com/index.php?/topic/90530-11-community-tech-tree-24-last-updated-180416/) and [The Comprehensive Kerbal Archive Network (CKAN)](http://forum.kerbalspaceprogram.com/index.php?/topic/90246-the-comprehensive-kerbal-archive-network-ckan-package-manager-v1161-13-mar-2016/) . KSP Interstellar Extended also uses [TweakScale](http://forum.kerbalspaceprogram.com/index.php?/topic/101540-112-tweakscale-v229apr-30-fixes-and-recompile/) and [Interstellar Fuel Switch](http://forum.kerbalspaceprogram.com/index.php?/topic/106243-112-interstellar-fuel-switch-129-updated-2-5-2016-new-switching-tech-requirement/)
 
+## Navigation
+
+[KSPIE-Filter-Extension]KSPIE-Filter-Extension
+
+
 ## Parts
 
 ### Conventional Propulsion
