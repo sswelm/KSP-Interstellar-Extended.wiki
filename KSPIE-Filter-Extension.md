@@ -7,29 +7,29 @@ after you select the KSPI Catagory, you are presented with a list of categories 
 ![KSPIE Extended Catagories](https://i.imgur.com/VXctI2m.png)
 
 The Full list of catagories:
-Pods
-Structural Parts
-Fuel Tanks
-Radioactive Storage
-Antimatter Storage
-High Power Storage
-RCS	
-Chemical Propulsion
-Electric Propulsion
-Nuclear Propulsion
-Fusion Propulsion
-Photon Propulsion
-Thermal Nozzles
-Magnetic Nozzles	
-Reactors 
-Radiators 
-Electric Power Generators
-Beam Generators
-Beamed Power Transmitters
-Thermal Power Receivers
-Photovoltaic Power Receivers
-Rectenna Power Receivers
-Phased Array Transceiver 
-IRSU
-Science	
-Warp Engines
+* Pods
+* Structural Parts
+* Fuel Tanks
+* Radioactive Storage
+* Antimatter Storage
+* High Power Storage
+* RCS	
+* Chemical Propulsion
+* Electric Propulsion
+* Nuclear Propulsion
+* Fusion Propulsion
+* Photon Propulsion
+* Thermal Nozzles
+* Magnetic Nozzles	
+* Reactors 
+* Radiators 
+* Electric Power Generators
+* Beam Generators
+* Beamed Power Transmitters
+* Thermal Power Receivers
+* Photovoltaic Power Receivers
+* Rectenna Power Receivers
+* Phased Array Transceiver 
+* IRSU
+* Science	
+* Warp Engines
