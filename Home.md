@@ -1,13 +1,11 @@
 # KSP Interstellar Extended ( KSPI-E )
 
 1. [Introduction](#introduction)
-1. [installation]
+1. [Installation](#installation)
 1. [Parts](#parts)
 1. [Resources](#resources)
 1. [Technology](#technology)
 1. [Guides](#guides)
-
-
 
 ----------------------------------------------------------------
 
@@ -19,49 +17,52 @@ KSP Interstellar Extended aims to continue in [Fractal_UK's](http://forum.kerbal
 
 We attempt to portray both the amazing power of these technologies as well as their drawbacks - including the tremendous difficulty of obtaining resources like antimatter and the difficulties associated with storing it safely. The goal is to reward players who develop advanced infrastructure on other planets with new, novel and powerful technologies capable of helping Kerbals explore planets in new and exciting ways. The principal goal of KSP Interstellar is to expand Kerbal Space Program with interesting technologies and to provide a logical and compelling technological progression beginning with technologies that could have been available in the 1970s/1980s, then technologies that could be available within the next few years, progressing to technologies that may not be available for many decades, all the way out to speculative technologies that are theoretically sound but may or may not ever be realized in practice. 
 
-KSPI-E is fully integrated with [Community Tech Tree](http://forum.kerbalspaceprogram.com/index.php?/topic/90530-11-community-tech-tree-24-last-updated-180416/) and [The Comprehensive Kerbal Archive Network (CKAN)](http://forum.kerbalspaceprogram.com/index.php?/topic/90246-the-comprehensive-kerbal-archive-network-ckan-package-manager-v1161-13-mar-2016/) . KSP Interstellar Extended also uses [TweakScale](http://forum.kerbalspaceprogram.com/index.php?/topic/101540-112-tweakscale-v229apr-30-fixes-and-recompile/) and [Interstellar Fuel Switch](http://forum.kerbalspaceprogram.com/index.php?/topic/106243-112-interstellar-fuel-switch-129-updated-2-5-2016-new-switching-tech-requirement/)
+KSPI-E is fully integrated with [Community Tech Tree](http://forum.kerbalspaceprogram.com/index.php?/topic/90530-*) and [The Comprehensive Kerbal Archive Network (CKAN)](http://forum.kerbalspaceprogram.com/index.php?/topic/90246-*) . KSP Interstellar Extended also uses [TweakScale](http://forum.kerbalspaceprogram.com/index.php?/topic/101540-*) and [Interstellar Fuel Switch](http://forum.kerbalspaceprogram.com/index.php?/topic/106243-*)
+
+## Installation
+
+The easiest way to install KSP Interstellar Extended is using [The Comprehensive Kerbal Archive Network (CKAN)](http://forum.kerbalspaceprogram.com/index.php?/topic/90246-*), as that will install dependencies for you.
 
 ## Navigation
 
 [KSPIE Filter Extension](KSPIE-Filter-Extension)
 
-
 ## Parts
 
 ### Conventional Propulsion
 
-* [HA-1 Aluminum Hybrid Rocket](wiki/HA-1-Aluminum-Hybrid-Rocket) - Hybrid solid/liquid oxygen rocket that is easy to refuel but has moderate thrust and low specific impulse.
-* [Deinonychus 1-D](wiki/Deinonychus 1 D ) - Advanced Liquid Rocket Engine that uses dense but non-toxic fuel.
-* [D-T Vista](wiki/D T Vista) - A laser pumped inertial fusion engine.
-* [Thermal Ramjet Nozzle / Thermal Turbojet](wiki/Thermal Ramjet Nozzle and Thermal Turbojet) - Uses the thermal power of a reactor to heat propellant and produce thrust.
-* [Plasma Thruster](wiki/Plasma Thruster) - Uses electrical power to expel an exhaust plasma.
-* [Solar Sail](wiki/Solar Sail) - Uses light to propel your craft.
-* [ATTILA Thruster](wiki/ATTILA Thruster) - An electrical engine that produces more thrust than the plasma engine, but at lower efficiency.
-* [CANDLE Traveling Wave Reactor Engine](wiki/CANDLE Traveling Wave Reactor Engine) - Tiny nuclear engine designed for probes.
-* [Closed Cycle Gas Core Engine](wiki/Closed Cycle Gas Core Engine) - Heavy nuclear engine with huge isp.
-* [Direct Cycle Nuclear Turbojet](wiki/Direct Cycle Nuclear Turbojet) - Atomic engine suitable for spaceplanes.
-* [Magnetic Nozzle](wiki/Magnetic Nozzle) - Advenced electric engine that uses electromagnetic field.
-* [Magneto Inertial Fusion Engine](wiki/Magneto Inertial Fusion Engine) - Cheap fusion Engine.
-* [Solid NTR NERVA](wiki/Solid NTR NERVA) - Basic nuclear engine.
-* [Thermal Launch Nozle](wiki/Thermal Launch Nozle) - Another thermal rocket designed for launches.
-* [Tokamak Fusion Engine](wiki/Tokamak Fusion Engine) - Fusion engine with buildin reactor.
-* [TORY Nuclear Ramjet Engine](wiki/TORY Nuclear Ramjet Engine) - nuclear open cycle engine.
-* [VX-500 VASIMR Engine](wiki/VX 500 VASIMR Engine) - Ion engine.
+* [[HA-1 Aluminum Hybrid Rocket]] - Hybrid solid/liquid oxygen rocket that is easy to refuel but has moderate thrust and low specific impulse.
+* [[Deinonychus 1-D]] - Advanced Liquid Rocket Engine that uses dense but non-toxic fuel.
+* [[D-T Vista]] - A laser pumped inertial fusion engine.
+* [Thermal Ramjet Nozzle / Thermal Turbojet](wiki/Thermal-Ramjet-Nozzle-and-Thermal-Turbojet) - Uses the thermal power of a reactor to heat propellant and produce thrust.
+* [[Plasma Thruster]] - Uses electrical power to expel an exhaust plasma.
+* [[Solar Sail]] - Uses light to propel your craft.
+* [[ATTILA Thruster]] - An electrical engine that produces more thrust than the plasma engine, but at lower efficiency.
+* [[CANDLE Traveling Wave Reactor Engine]] - Tiny nuclear engine designed for probes.
+* [[Closed Cycle Gas Core Engine]] - Heavy nuclear engine with huge isp.
+* [[Direct Cycle Nuclear Turbojet]] - Atomic engine suitable for spaceplanes.
+* [[Magnetic Nozzle]] - Advenced electric engine that uses electromagnetic field.
+* [[Magneto Inertial Fusion Engine]] - Cheap fusion Engine.
+* [[Solid NTR NERVA]] - Basic nuclear engine.
+* [[Thermal Launch Nozle]] - Another thermal rocket designed for launches.
+* [[Tokamak Fusion Engine]] - Fusion engine with built-in reactor.
+* [[TORY Nuclear Ramjet Engine]] - Nuclear open cycle engine.
+* [[VX-500 VASIMR Engine]] - Ion engine.
 
 ### Energy Production
 
 **Reactors** are devices that are designed to use up some fuel in order to create heat. In this sense, a reactor could be anything from a bonfire to an antimatter reactor. The power output of a reactor is ultimately determined by the energy density of the fuel; in space travel it is important to maximize energy density in order to keep weight to a minimum.
-In KSP Interstellar Extended , reactors produce [[Thermal Power]], which is consumed by either electrical generators to produce [[MegaJoules]] , or [thermal rockets and turbojets](Thermal Ramjet Nozzle and Thermal Turbojet) to produce thrust.  Generators and thermal rockets **MUST** be attached directly to a reactor in order to function.
+In KSP Interstellar Extended , reactors produce [[Thermal Power]], which is consumed by either electrical generators to produce [[MegaJoules]] , or [thermal rockets and turbojets](wiki/Thermal-Ramjet-Nozzle-and-Thermal-Turbojet) to produce thrust.  Generators and thermal rockets **MUST** be attached directly to a reactor in order to function.
 
-* [Pebble Bed Reactor](wiki/Pebble Bed Reactor) - Basic fission reactor.
-* [Molten Salt Reactor](wiki/Molten Salt Reactor) - Nuclear reactor with liquid core.
-* [Dusty Plasma Fission Fragment Reactor](wiki/Dusty Plasma Fission Fragment Reactor) - advanced fission reactor.
-* [Open Cycle Gas Core Reactor](wiki/Open Cycle Gas Core Reactor) - Nuclear reactor with great thermal power.
-* [Magnetic Confinement Fusion Reactor](wiki/Magnetic Confinement Fusion Reactor) - Basic fusion reactor.
-* [Magneto Inertial Fusion Reactor](wiki/Magneto Inertial Fusion Reactor) - small version of fusion reactor.
-* [IXS Magnetic Confinement Fusion Reactor](wiki/IXS Magnetic Confinement Fusion Reactor) - Advanced fusion reactor with integrated generator.
-* [Antimatter Initiated Fusion Reactor](wiki/Antimatter Initiated Fusion Reactor) - Fusion reactor that uses antimatter to start fission proces.
-* [Plasama Beam Core Antimatter Reactor](wiki/Plasama Beam Core Antimatter Reactor) - Antimatter Reactor.
+* [[Pebble Bed Reactor]] - Basic fission reactor.
+* [[Molten Salt Reactor]] - Nuclear reactor with liquid core.
+* [[Dusty Plasma Fission Fragment Reactor]] - advanced fission reactor.
+* [[Open Cycle Gas Core Reactor]] - Nuclear reactor with great thermal power.
+* [[Magnetic Confinement Fusion Reactor]] - Basic fusion reactor.
+* [[Magneto Inertial Fusion Reactor]] - small version of fusion reactor.
+* [[IXS Magnetic Confinement Fusion Reactor]] - Advanced fusion reactor with integrated generator.
+* [[Antimatter Initiated Fusion Reactor]] - Fusion reactor that uses antimatter to start fission proces.
+* [[Plasma Beam Core Antimatter Reactor]] - Antimatter Reactor.
 
 ### Electrical Generators
 
@@ -71,38 +72,38 @@ All sizes of generators function exactly the same, but suffer from a large penal
 
 The effectiveness of an electric generator is primarily determined by its percentage of Carnot efficiency parameter. An ideal heat engine generates power at the theoretical Carnot efficiency. However, in practice most heat engines operate at a somewhat lesser efficiency. Your true efficiency is dependent on the temperature of your reactor and the temperature of your radiators. The hotter your reactor and the colder your radiators are, the closer your efficiency will be to the maximum.
 
-* [Charged Particles Electric Generator](wiki/Charged Particles Electric Generator) - advanced generator for reactors that produce charged particles.
-* [Thermal Electric Generator](wiki/Thermal Electric Generator) - generator designed for reactors that generates lot of heat.
-* [Super Capacitor](wiki/Super Capacitor) - power bank that can unleash huge amount of energy in short burst.
+* [[Charged Particles Electric Generator]] - advanced generator for reactors that produce charged particles.
+* [[Thermal Electric Generator]] - generator designed for reactors that generates lot of heat.
+* [[Super Capacitor]] - power bank that can unleash huge amount of energy in short burst.
 
 ### FTL Propulsion
 
-* [Warp Drive](wiki/Warp Drives) - Translates a spacecraft through space without altering its physical momentum.
+* [[Warp Drive]] - Translates a spacecraft through space without altering its physical momentum.
 
 ### Resource Detection
 
-* [Dual Technique Magnetometer](wiki/Dual-Technique-Magnetometer) - Survey planetary magnetic fields and look for Antimatter in radiation belts.
-* [Gamma-Ray Spectrometer](wiki/Gamma-Ray Spectrometer) - Survey planets for Uranium and Thorium deposits.
-* [Liquid Chromatograph Mass Spectrometer](wiki/Liquid Chromatograph Mass Spectrometer) - Determine the composition of oceans.
-* [Gas Chromatograph Mass Spectrometer](wiki/Gas Chromatograph Mass Spectrometer) - Determine the composition of atmosphere.
+* [[Dual Technique Magnetometer]] - Survey planetary magnetic fields and look for Antimatter in radiation belts.
+* [[Gamma-Ray Spectrometer]] - Survey planets for Uranium and Thorium deposits.
+* [[Liquid Chromatograph Mass Spectrometer]] - Determine the composition of oceans.
+* [[Gas Chromatograph Mass Spectrometer]] - Determine the composition of atmosphere.
 
 ### Resource Gathering
 
-* [Antimatter Collector](wiki/Antimatter Collector) - Gather Antimatter from radiation belts
-* [Atmospheric Scoop](wiki/Atmospheric Scoop) - ( and large Radial Atmospheric Scoop ) Scoop resources from the local atmosphere
-* [ISRU Refinery](wiki/ISRU Refinery) ( and 3,75m , 2,5m ) - Resource gathering from planetary surfaces
-* [Microwave Power Transceivers](wiki/Microwave Power Transceivers) - Transmit or receive microwave beamed power
+* [[Antimatter Collector]] - Gather Antimatter from radiation belts
+* [[Atmospheric Scoop]] - (and large Radial Atmospheric Scoop) Scoop resources from the local atmosphere
+* [[ISRU Refinery]] ( and 3,75m , 2,5m ) - Resource gathering from planetary surfaces
+* [[Microwave Power Transceivers]] - Transmit or receive microwave beamed power
 
 ### Resource Storage
 
-* [Antimatter Tanks](wiki/Antimatter Tanks) -  Store Antimatter.
-* [Cryostats](wiki/Cryostats) - Store resources at cryogenic temperatures
+* [[Antimatter Tanks]] -  Store Antimatter.
+* [[Cryostats]] - Store resources at cryogenic temperatures
 
 ### Science
 
-* [IR Telescope](wiki/IR Telescope) - explore the [distant reaches of the universe ( wikipedia )](https://en.wikipedia.org/wiki/Hubble_deep_field) with this Infra-red Telescope
-* [Computer Core](wiki/Computer Core) - Computerized control part that can become artificially intelligent and perform its own science research.
-* [Science Laboratory](wiki/Science Laboratory) - Perform science research, produce antimatter or centrifuge deuterium
+* [[IR Telescope]] - explore the [distant reaches of the universe (wikipedia)](https://en.wikipedia.org/wiki/Hubble_deep_field) with this Infra-red Telescope
+* [[Computer Core]] - Computerized control part that can become artificially intelligent and perform its own science research.
+* [[Science Laboratory]] - Perform science research, produce antimatter or centrifuge deuterium
 
 ### Thermal Management
 
@@ -190,4 +191,5 @@ These are topics for which we have more specific guides, and a few where we coul
 * [[IR Telescope Science Platform]]
 
 ## Have a Question?
+
 Check out the [FAQ](wiki/Frequently Asked Questions).  If that doesn't help, either I or another player will be happy to help on the [forum thread](http://forum.kerbalspaceprogram.com/index.php?/topic/100190-112-ksp-interstellar-extended-1815-01-05-2016-new-umbrella-radiator/).  Don't be overwhelmed by the hundreds of pages of forum posts for this mod.  Use the "search thread" tool near the upper right corner to find your particular issue.
