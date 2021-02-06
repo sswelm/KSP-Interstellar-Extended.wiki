@@ -17,11 +17,11 @@ KSP Interstellar Extended aims to continue in [Fractal_UK's](http://forum.kerbal
 
 We attempt to portray both the amazing power of these technologies as well as their drawbacks - including the tremendous difficulty of obtaining resources like antimatter and the difficulties associated with storing it safely. The goal is to reward players who develop advanced infrastructure on other planets with new, novel and powerful technologies capable of helping Kerbals explore planets in new and exciting ways. The principal goal of KSP Interstellar is to expand Kerbal Space Program with interesting technologies and to provide a logical and compelling technological progression beginning with technologies that could have been available in the 1970s/1980s, then technologies that could be available within the next few years, progressing to technologies that may not be available for many decades, all the way out to speculative technologies that are theoretically sound but may or may not ever be realized in practice. 
 
-KSPI-E is fully integrated with [Community Tech Tree](http://forum.kerbalspaceprogram.com/index.php?/topic/90530-*) and [The Comprehensive Kerbal Archive Network (CKAN)](http://forum.kerbalspaceprogram.com/index.php?/topic/90246-*) . KSP Interstellar Extended also uses [TweakScale](http://forum.kerbalspaceprogram.com/index.php?/topic/101540-*) and [Interstellar Fuel Switch](http://forum.kerbalspaceprogram.com/index.php?/topic/106243-*)
+KSPI-E is fully integrated with [Community Tech Tree](http://forum.kerbalspaceprogram.com/index.php?/topic/90530-*) and [The Comprehensive Kerbal Archive Network (CKAN)](https://forum.kerbalspaceprogram.com/index.php?/topic/197082-*) . KSP Interstellar Extended also uses [TweakScale](http://forum.kerbalspaceprogram.com/index.php?/topic/101540-*) and [Interstellar Fuel Switch](http://forum.kerbalspaceprogram.com/index.php?/topic/106243-*)
 
 ## Installation
 
-The easiest way to install KSP Interstellar Extended is using [The Comprehensive Kerbal Archive Network (CKAN)](http://forum.kerbalspaceprogram.com/index.php?/topic/90246-*), as that will install dependencies for you.
+The easiest way to install KSP Interstellar Extended is using [The Comprehensive Kerbal Archive Network (CKAN)](https://forum.kerbalspaceprogram.com/index.php?/topic/197082-*), as that will install dependencies for you.
 
 ## Navigation
 
