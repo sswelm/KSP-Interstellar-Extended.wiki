@@ -1,1 +1,1 @@
-Lithium is an effective electric engine propellant and thanks to it neutron absorbtion properties also an effective propellant used by fusion engines.
+Lithium is an effective electric engine propellant and thanks to it neutron absorption properties also an effective propellant used by fusion engines.
