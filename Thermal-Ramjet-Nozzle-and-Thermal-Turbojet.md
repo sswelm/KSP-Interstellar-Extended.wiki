@@ -3,7 +3,7 @@ Chemical-fueled rockets derive their thrust from a chemical reaction that produc
 
 As such, these rocket nozzles may produce almost innumerable combinations of thrust and specific impulse depending upon the reactor that they are connected to and the reaction mass you're using.  All sizes of thermal nozzle and turbojet function exactly the same, but they will suffer a large penalty if attached to the wrong-sized reactor.
 
-**This part must be connected directly to a reactor or [Thermal Receiver](Microwave Power Transceivers) in order to function**
+**This part must be connected directly to a reactor or a [[thermal receiver|Microwave Power Transceivers]] in order to function**
 
 ### Thermal Ramjet Nozzle
 
